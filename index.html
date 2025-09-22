@@ -1,13 +1,48 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>My web page</title>
-    </head>
-    <body>
-        <h1>Pawon Bu Endah</h1>
-        <p>This is my first web page.</p>
-        <p>It contains a 
-             <strong>main heading</strong> and <em> paragraph </em>.
-        </p>
-    </body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table, th, td {
+            border-collapse: collapse;
+            border: 1px solid;
+        }
+        td, img{
+            height: 75px;
+        }
+        .tengah {
+        margin-left: auto;
+        margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>Table Pekerja</h1>
+    <table class="tengah">
+        <tr>
+            <th rowspan="2">No</th>
+            <th rowspan="2">Nama</th>
+            <th colspan="3">Divisi</th>
+            <th rowspan="2">Foto Profil</th>
+        </tr>
+          <tr>
+            
+            
+            <th>Jabatan</th>
+            <th>Gaji</th>
+            <th>Masa Kerja</th>
+            
+        </tr>
+          <tr>
+            <td>1</td>
+            <td>Citra Dewi</td>
+            <td>Manager Satpam</td>
+            <td>5.500.000</td>
+            <td>1997-Sekarang</td>
+            <td><img src="photo/citra.JPG" alt=""></td>
+        </tr>
+    </table>
+</body>
 </html>
